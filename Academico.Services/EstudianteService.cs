@@ -57,7 +57,7 @@ namespace Academico.Services
                 Nombre = estudiante.Nombre,
                 PrimerApellido = estudiante.PrimerApellido,
                 SegundoApellido = estudiante.SegundoApellido,
-                CorreoElectronico = estudiante.CorreoElectronico,
+                CorreoElectronico = estudiante.CorreoElectronico, 
                 Telefono = estudiante.Telefono,
                 Estado = estudiante.Estado,
                 FechaCreacion = estudiante.FechaCreacion

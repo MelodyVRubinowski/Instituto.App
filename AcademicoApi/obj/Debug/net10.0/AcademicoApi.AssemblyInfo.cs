@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AcademicoApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0daf84708a1f48b65cc9369fcb643d1c4c327274")]
 [assembly: System.Reflection.AssemblyProductAttribute("AcademicoApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AcademicoApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
