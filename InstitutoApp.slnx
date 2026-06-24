@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Academico.Common/Academico.Common.csproj" />
+  <Project Path="Academico.Data/Academico.Data.csproj" />
+  <Project Path="Academico.DTOs/Academico.DTOs.csproj" />
+  <Project Path="Academico.Entities/Academico.Entities.csproj" />
+  <Project Path="Academico.Repository/Academico.Repository.csproj" />
+  <Project Path="Academico.Services/Academico.Services.csproj" />
+  <Project Path="AcademicoApi/AcademicoApi.csproj" />
+</Solution>

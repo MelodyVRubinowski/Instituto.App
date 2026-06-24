@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>7b1092d9-d3cb-44cc-b0c7-c95c21aaf894</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="10.0.9">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Academico.Common\Academico.Common.csproj" />
+    <ProjectReference Include="..\Academico.Data\Academico.Data.csproj" />
+    <ProjectReference Include="..\Academico.DTOs\Academico.DTOs.csproj" />
+    <ProjectReference Include="..\Academico.Services\Academico.Services.csproj" />
+  </ItemGroup>
+
+</Project>
